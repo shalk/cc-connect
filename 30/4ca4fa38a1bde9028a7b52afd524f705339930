@@ -1,0 +1,60 @@
+web/src/i18n/locales/es.json
+  s_d0616eeabeb25e::t_e29d246d00acc6 59-78
+web/src/i18n/locales/zh-TW.json
+  s_d0616eeabeb25e::t_e29d246d00acc6 59-78
+web/src/pages/Projects/ProjectDetail.tsx
+  s_d0616eeabeb25e::t_88c8102566dcbe 276-326
+  s_d0616eeabeb25e::t_4249be0443fef3 6,9-13
+  s_d0616eeabeb25e::t_e849c8209d5d4f 64
+  s_d0616eeabeb25e::t_a6e509c00f493e 346
+  s_d0616eeabeb25e::t_91da6ca961836b 89-100
+  s_d0616eeabeb25e::t_ec66395bee9933 193-194
+  s_d0616eeabeb25e::t_d3207823cd1f1f 227-247
+  s_d0616eeabeb25e::t_471a7120f1ddd8 612-709
+core/management.go
+  s_d0616eeabeb25e::t_9ee433d18e00f8 34-35
+  s_d0616eeabeb25e::t_935dd5116e6188 13
+  s_d0616eeabeb25e::t_853ba2df4f38f3 758-759,773-802
+  s_d0616eeabeb25e::t_5b76423e363aa1 864-866,881-882
+  s_d0616eeabeb25e::t_54af22d8ce2f6b 803,985-1117
+  s_d0616eeabeb25e::t_d5c6b5096e6f64 652-653
+config/config.go
+  s_d0616eeabeb25e::t_92fc6ced06a3a0 3574-3579
+  s_d0616eeabeb25e::t_a103dca20972e3 3492-3507
+  s_d0616eeabeb25e::t_54ca59a758dda7 3378-3382
+web/src/i18n/locales/ru.json
+  s_d0616eeabeb25e::t_e29d246d00acc6 59-78
+web/src/i18n/locales/zh.json
+  s_d0616eeabeb25e::t_e29d246d00acc6 59-78
+web/src/api/projects.ts
+  s_d0616eeabeb25e::t_e96b28c4abc6a3 30-31,57-67
+  s_d0616eeabeb25e::t_2cb24d00919853 82-90
+web/src/i18n/locales/ja.json
+  s_d0616eeabeb25e::t_e29d246d00acc6 59-78
+cmd/cc-connect/main.go
+  s_d0616eeabeb25e::t_77d1aa5752d126 1177-1178
+config/config_test.go
+  s_d0616eeabeb25e::t_892e32a6925aae 2804-2856
+core/management_test.go
+  s_d0616eeabeb25e::t_d292701713fd4b 3013-3113
+web/src/i18n/locales/ko.json
+  s_d0616eeabeb25e::t_e29d246d00acc6 59-78
+web/src/i18n/locales/en.json
+  s_d0616eeabeb25e::t_e29d246d00acc6 59-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "304ca4fa38a1bde9028a7b52afd524f705339930",
+  "prompts": {},
+  "sessions": {
+    "s_d0616eeabeb25e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8ab82052-699f-4da9-bed1-a8ce762cc49b",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "shalk(xiao kun) <xshalk@outlook.com>"
+    }
+  }
+}
